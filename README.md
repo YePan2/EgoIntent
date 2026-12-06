@@ -24,6 +24,7 @@ Official repository for the paper: **EgoIntent: A Pre-Outcome Micro-Step Benchma
 
 ## 🚀 News
 
+- **[2026-12]** Our paper, **EgoIntent**, has been accepted to **AAAI 2027**.
 - **[2026-08]** The EgoIntent dataset and project repository are publicly available.
 
 ---
